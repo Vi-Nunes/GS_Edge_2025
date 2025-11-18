@@ -19,6 +19,7 @@ O projeto demonstra conceitos fundamentais de lógica de programação e estrutu
 # 🎯 2. Objetivo do Projeto
 
 O objetivo principal é oferecer uma ferramenta didática que permite:
+
 -Aprender estruturas de menus em sistemas embarcados
 
 -Praticar lógica de decisão e fluxos condicionais
@@ -35,6 +36,7 @@ O objetivo principal é oferecer uma ferramenta didática que permite:
 # 🧩 3. Componentes Utilizados
 
 Este projeto utiliza:
+
 - Arduino Uno
 
 - Display LCD I2C 20x4
@@ -51,6 +53,7 @@ Este projeto utiliza:
 
 O sistema é organizado em módulos funcionais que tornam a navegação simples e intuitiva:
 
+
 1. Seleção de Idioma
 
 O usuário escolhe entre:
@@ -58,6 +61,7 @@ O usuário escolhe entre:
 -Português (PT-BR)
 
 -Inglês (EN-US)
+
 
 2. Menu Principal
 
@@ -69,6 +73,7 @@ Exibe as opções disponíveis, como:
 
 -Configuração
 
+
 3. Resposta Livre
 
 O sistema apresenta:
@@ -76,6 +81,7 @@ O sistema apresenta:
 -Pergunta de resposta livre
 
 -Tempo
+
 
 4. Quiz Interativo (Testes)
 
@@ -87,6 +93,7 @@ O sistema apresenta:
 
 -Entrada da resposta pelo usuário
 
+
 5. Mensagens de Feedback
 
 O programa informa se a resposta foi:
@@ -96,6 +103,7 @@ O programa informa se a resposta foi:
 -Incorreta
 
 -Inválida
+
 
 6. Reinício do Sistema
 
