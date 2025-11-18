@@ -20,10 +20,15 @@ O projeto demonstra conceitos fundamentais de lógica de programação e estrutu
 
 O objetivo principal é oferecer uma ferramenta didática que permite:
 -Aprender estruturas de menus em sistemas embarcados
+
 -Praticar lógica de decisão e fluxos condicionais
+
 -Introduzir quizzes interativos usando Arduino
+
 -Expor noções básicas de internacionalização (PT/EN)
+
 -Utilizar simulação no Wokwi de forma prática e acessível
+
 -Ideal para projetos acadêmicos, apresentações e estudos iniciais de Arduino.
 
 
@@ -31,10 +36,15 @@ O objetivo principal é oferecer uma ferramenta didática que permite:
 
 Este projeto utiliza:
 - Arduino Uno
+
 - Display LCD I2C 20x4
+
 - Joystick
+
 - Button
+
 - Mini Breadboard
+
 - Wires
 
 # 🧠 4. Estrutura Geral do Sistema
@@ -44,34 +54,47 @@ O sistema é organizado em módulos funcionais que tornam a navegação simples 
 1. Seleção de Idioma
 
 O usuário escolhe entre:
+
 -Português (PT-BR)
+
 -Inglês (EN-US)
 
 2. Menu Principal
 
 Exibe as opções disponíveis, como:
+
 -Resposta Livre
+
 -Testes
+
 -Configuração
 
 3. Resposta Livre
 
 O sistema apresenta:
+
 -Pergunta de resposta livre
+
 -Tempo
 
 4. Quiz Interativo (Testes)
 
 O sistema apresenta:
+
 -Perguntas de múltipla escolha
+
 -Alternativas
+
 -Entrada da resposta pelo usuário
 
 5. Mensagens de Feedback
 
 O programa informa se a resposta foi:
+
 -Correta
+
 -Incorreta
+
 -Inválida
 
 6. Reinício do Sistema
@@ -79,22 +102,33 @@ O programa informa se a resposta foi:
 O usuário pode retornar ao início a qualquer momento ao utilizar o botão (Button)
 
 
-#🌐 5. Sistema de Idiomas
+# 🌐 5. Sistema de Idiomas
 
 Toda a navegação pode ser feita em PT-BR ou EN-US, incluindo:
+
 -Menus
+
 -Perguntas
+
 -Alternativas
+
 -Mensagens de conclusão
+
 -Instruções
+
 -A troca de idioma ocorre no início do programa e personaliza toda a experiência.
 
 
-# 📄 10. Aplicações Educacionais
+# 📄 6. Aplicações Educacionais
 
 Este projeto pode ser usado em:
+
 -Aulas de lógica de programação
+
 -Introdução ao Arduino
+
 -Projetos escolares e universitários
+
 -Estudos de estruturação de menus interativos
+
 -Protótipos de aplicações educacionais
