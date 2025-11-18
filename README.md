@@ -27,7 +27,7 @@ O objetivo principal é oferecer uma ferramenta didática que permite:
 -Ideal para projetos acadêmicos, apresentações e estudos iniciais de Arduino.
 
 
-# 🧩 3. Componentes Utilizados (Wokwi)
+# 🧩 3. Componentes Utilizados
 
 Este projeto utiliza:
 - Arduino Uno
