@@ -2,7 +2,9 @@
 
 # Autores:
 Felipe Silva Santos Menezes - RM566607
+
 Roger De Carvalho Paiva -	RM566949
+
 Victor Nunes Braz -	RM567906
 
 
